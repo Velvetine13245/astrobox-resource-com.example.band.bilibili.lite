@@ -1,6 +1,6 @@
 {
   "item": {
-    "id": "io.github.astralsightstudios.wristbili",
+    "id": "com.velvetine.wristbili",
     "restype": "quick_app",
     "name": "腕上哔哩-WristBili",
     "description": "专为小米Vela量身定制的第三方b站\n欢迎使用WristBiliv3.1.6感谢你的支持！为了您享受更卓越的体验，我们强烈建议您升级到此版本！！！\n1.播放源新增服务器模式视频播放帧率大约8fps\n2.直播新增在手环上看可在手环播放帧率大约3fps\n3.私信顺序修复\n4.视频总结问题修复\n5.重启概率减到最低\n6.清了一些死代码降低一点内存\n7.视频播放器体验提升升级为五缓冲预加载\n8.首页视觉换新新增加载动画\n9.新图标这个版本不会增加至少得等到下个月\n10.修复其他已知问题提升用户体验\n可以进Q群讨论提意见",
