@@ -1,74 +1,72 @@
 {
-  "downloads": {
-    "xmb9p": {
-      "file_name": "downloads/WristBili3.1.6Pro版.rpk",
-      "sha256": "03dc8ec8025b1dedf9959f8d2a05d09f83b1898fd80049b649f74280e5a3d170",
-      "version": "3.1.6",
-      "versionCode": 316
-    },
-    "xmrw5": {
-      "file_name": "downloads/WristBili3.1.6Pro版.rpk",
-      "sha256": "03dc8ec8025b1dedf9959f8d2a05d09f83b1898fd80049b649f74280e5a3d170",
-      "version": "3.1.6",
-      "versionCode": 316
-    },
-    "xmrw5xring": {
-      "file_name": "downloads/WristBili3.1.6Pro版.rpk",
-      "sha256": "03dc8ec8025b1dedf9959f8d2a05d09f83b1898fd80049b649f74280e5a3d170",
-      "version": "3.1.6",
-      "versionCode": 316
-    },
-    "xmrw6": {
-      "file_name": "downloads/WristBili3.1.6Pro版.rpk",
-      "sha256": "03dc8ec8025b1dedf9959f8d2a05d09f83b1898fd80049b649f74280e5a3d170",
-      "version": "3.1.6",
-      "versionCode": 316
-    },
-    "xmws4": {
-      "file_name": "downloads/WristBili3.1.6Pro版.rpk",
-      "sha256": "03dc8ec8025b1dedf9959f8d2a05d09f83b1898fd80049b649f74280e5a3d170",
-      "version": "3.1.6",
-      "versionCode": 316
-    },
-    "xmws441": {
-      "file_name": "downloads/WristBili3.1.6Pro版.rpk",
-      "sha256": "03dc8ec8025b1dedf9959f8d2a05d09f83b1898fd80049b649f74280e5a3d170",
-      "version": "3.1.6",
-      "versionCode": 316
-    },
-    "xmws4xring": {
-      "file_name": "downloads/WristBili3.1.6Pro版.rpk",
-      "sha256": "03dc8ec8025b1dedf9959f8d2a05d09f83b1898fd80049b649f74280e5a3d170",
-      "version": "3.1.6",
-      "versionCode": 316
-    },
-    "xmws5": {
-      "file_name": "downloads/WristBili3.1.6Pro版.rpk",
-      "sha256": "03dc8ec8025b1dedf9959f8d2a05d09f83b1898fd80049b649f74280e5a3d170",
-      "version": "3.1.6",
-      "versionCode": 316
-    }
-  },
-  "ext": {},
   "item": {
-    "author": [
-      {
-        "bindABAccount": true,
-        "name": "Velvetine"
-      }
-    ],
-    "cover": "media/cover.webp",
-    "description": "专为小米Vela量身定制的第三方b站\n欢迎使用WristBiliv3.1.6感谢你的支持！为了您享受更卓越的体验，我们强烈建议您升级到此版本！！！\n1.播放源新增服务器模式视频播放帧率大约8fps\n2.直播新增在手环上看可在手环播放帧率大约3fps\n3.私信顺序修复\n4.视频总结问题修复\n5.重启概率减到最低\n6.清了一些死代码降低一点内存\n7.视频播放器体验提升升级为五缓冲预加载\n8.首页视觉换新新增加载动画\n9.新图标这个版本不会增加至少得等到下个月\n10.修复其他已知问题提升用户体验\n开源链接→https://github.com/Velvetine13245/WristBili?tab=AGPL-3.0-1-ov-file\n可以进Q群讨论提意见：827739055",
-    "icon": "media/icon.webp",
-    "id": "com.example.band.bilibili.lite",
+    "id": "io.github.astralsightstudios.wristbili",
+    "restype": "quick_app",
     "name": "腕上哔哩-WristBili",
+    "description": "专为小米Vela量身定制的第三方b站\n欢迎使用WristBiliv3.1.6感谢你的支持！为了您享受更卓越的体验，我们强烈建议您升级到此版本！！！\n1.播放源新增服务器模式视频播放帧率大约8fps\n2.直播新增在手环上看可在手环播放帧率大约3fps\n3.私信顺序修复\n4.视频总结问题修复\n5.重启概率减到最低\n6.清了一些死代码降低一点内存\n7.视频播放器体验提升升级为五缓冲预加载\n8.首页视觉换新新增加载动画\n9.新图标这个版本不会增加至少得等到下个月\n10.修复其他已知问题提升用户体验\n可以进Q群讨论提意见",
     "preview": [
       "media/preview-1.webp",
       "media/preview-2.webp",
       "media/preview-3.webp",
       "media/preview-4.webp"
     ],
-    "restype": "quick_app"
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Velvetine",
+        "bindABAccount": true
+      }
+    ]
   },
-  "links": []
+  "links": [
+    {
+      "title": "开源链接",
+      "url": "https://github.com/Velvetine13245/WristBili?tab=AGPL-3.0-1-ov-file",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "3.1.6",
+      "file_name": "downloads/WristBiIi3.1.6P.rpk",
+      "versionCode": 317
+    },
+    "xmrw5": {
+      "version": "3.1.6",
+      "file_name": "downloads/WristBiIi3.1.6P.rpk",
+      "versionCode": 317
+    },
+    "xmrw5xring": {
+      "version": "3.1.6",
+      "file_name": "downloads/WristBiIi3.1.6P.rpk",
+      "versionCode": 317
+    },
+    "xmrw6": {
+      "version": "3.1.6",
+      "file_name": "downloads/WristBiIi3.1.6P.rpk",
+      "versionCode": 317
+    },
+    "xmws4": {
+      "version": "3.1.6",
+      "file_name": "downloads/WristBiIi3.1.6P.rpk",
+      "versionCode": 317
+    },
+    "xmws441": {
+      "version": "3.1.6",
+      "file_name": "downloads/WristBiIi3.1.6P.rpk",
+      "versionCode": 317
+    },
+    "xmws4xring": {
+      "version": "3.1.6",
+      "file_name": "downloads/WristBiIi3.1.6P.rpk",
+      "versionCode": 317
+    },
+    "xmws5": {
+      "version": "3.1.6",
+      "file_name": "downloads/WristBiIi3.1.6P.rpk",
+      "versionCode": 317
+    }
+  },
+  "ext": {}
 }
