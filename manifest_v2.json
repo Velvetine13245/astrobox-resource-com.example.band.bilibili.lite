@@ -1,72 +1,79 @@
 {
-  "item": {
-    "id": "com.velvetine.wristbili",
-    "restype": "quick_app",
-    "name": "腕上哔哩-WristBili",
-    "description": "专为小米Vela量身定制的第三方b站\n欢迎使用WristBiliv3.1.6感谢你的支持！为了您享受更卓越的体验，我们强烈建议您升级到此版本！！！\n1.播放源新增服务器模式视频播放帧率大约8fps\n2.直播新增在手环上看可在手环播放帧率大约3fps\n3.私信顺序修复\n4.视频总结问题修复\n5.重启概率减到最低\n6.清了一些死代码降低一点内存\n7.视频播放器体验提升升级为五缓冲预加载\n8.首页视觉换新新增加载动画\n9.新图标这个版本不会增加至少得等到下个月\n10.修复其他已知问题提升用户体验\n可以进Q群讨论提意见",
-    "preview": [
-      "media/preview-1.webp",
-      "media/preview-2.webp",
-      "media/preview-3.webp",
-      "media/preview-4.webp"
-    ],
-    "icon": "media/icon.webp",
-    "cover": "media/cover.webp",
-    "author": [
-      {
-        "name": "Velvetine",
-        "bindABAccount": true
-      }
-    ]
-  },
-  "links": [
-    {
-      "title": "开源链接",
-      "url": "https://github.com/Velvetine13245/WristBili?tab=AGPL-3.0-1-ov-file",
-      "icon": "github-logo"
-    }
-  ],
-  "downloads": {
-    "xmb9p": {
-      "version": "3.1.6",
-      "file_name": "downloads/Wrist.rpk",
-      "versionCode": 317
-    },
-    "xmrw5": {
-      "version": "3.1.6",
-      "file_name": "downloads/Wrist.rpk",
-      "versionCode": 317
-    },
-    "xmrw5xring": {
-      "version": "3.1.6",
-      "file_name": "downloads/Wrist.rpk",
-      "versionCode": 317
-    },
-    "xmrw6": {
-      "version": "3.1.6",
-      "file_name": "downloads/Wrist.rpk",
-      "versionCode": 317
-    },
-    "xmws4": {
-      "version": "3.1.6",
-      "file_name": "downloads/Wrist.rpk",
-      "versionCode": 317
-    },
-    "xmws441": {
-      "version": "3.1.6",
-      "file_name": "downloads/Wrist.rpk",
-      "versionCode": 317
-    },
-    "xmws4xring": {
-      "version": "3.1.6",
-      "file_name": "downloads/Wrist.rpk",
-      "versionCode": 317
-    },
-    "xmws5": {
-      "version": "3.1.6",
-      "file_name": "downloads/Wrist.rpk",
-      "versionCode": 317
-    }
-  },
-  "ext": {}
+    "item":  {
+                 "id":  "com.velvetine.wristbili",
+                 "restype":  "quick_app",
+                 "name":  "腕上哔哩-WristBili",
+                 "description":  "专为小米 Vela 打造的第三方哔哩哔哩客户端（非官方）。\n3.1.7 优化版基于 WristBili 3.1.6 编译产物优化，非官方发布，仅供个人学习、非商业用途。\n1. 公共模块抽取与首屏解析减负，页面打开更轻量\n2. 点播帧率自适应、批量取帧与本地帧缓存（仅保留最近一部视频的帧）\n3. 设置页新增帧率选项（15/20/25/30 fps，默认 20）\n4. 屏幕常亮默认开启\n5. 生命周期与定时器清理，转码与直播路径更稳定\n6. 自有服务器默认 20fps，支持 fps 参数\n作者：Velvetine（上游）  优化：YizhimiaoYa-QAQ\n开源许可：AGPL-3.0",
+                 "preview":  [
+                                 "media/preview-1.webp",
+                                 "media/preview-2.webp",
+                                 "media/preview-3.webp",
+                                 "media/preview-4.webp"
+                             ],
+                 "icon":  "media/icon.webp",
+                 "cover":  "media/cover.webp",
+                 "author":  [
+                                {
+                                    "name":  "Velvetine",
+                                    "bindABAccount":  true
+                                }
+                            ]
+             },
+    "links":  [
+                  {
+                      "title":  "上游开源链接",
+                      "url":  "https://github.com/Velvetine13245/WristBili?tab=AGPL-3.0-1-ov-file",
+                      "icon":  "github-logo"
+                  },
+                  {
+                      "title":  "3.1.7 优化版仓库",
+                      "url":  "https://github.com/YizhimiaoYa-QAQ/wristbili-316",
+                      "icon":  "github-logo"
+                  }
+              ],
+    "downloads":  {
+                      "xmb9p":  {
+                                    "version":  "3.1.7",
+                                    "file_name":  "downloads/WristBili-3.1.7.rpk",
+                                    "versionCode":  318
+                                },
+                      "xmrw5":  {
+                                    "version":  "3.1.7",
+                                    "file_name":  "downloads/WristBili-3.1.7.rpk",
+                                    "versionCode":  318
+                                },
+                      "xmrw5xring":  {
+                                         "version":  "3.1.7",
+                                         "file_name":  "downloads/WristBili-3.1.7.rpk",
+                                         "versionCode":  318
+                                     },
+                      "xmrw6":  {
+                                    "version":  "3.1.7",
+                                    "file_name":  "downloads/WristBili-3.1.7.rpk",
+                                    "versionCode":  318
+                                },
+                      "xmws4":  {
+                                    "version":  "3.1.7",
+                                    "file_name":  "downloads/WristBili-3.1.7.rpk",
+                                    "versionCode":  318
+                                },
+                      "xmws441":  {
+                                      "version":  "3.1.7",
+                                      "file_name":  "downloads/WristBili-3.1.7.rpk",
+                                      "versionCode":  318
+                                  },
+                      "xmws4xring":  {
+                                         "version":  "3.1.7",
+                                         "file_name":  "downloads/WristBili-3.1.7.rpk",
+                                         "versionCode":  318
+                                     },
+                      "xmws5":  {
+                                    "version":  "3.1.7",
+                                    "file_name":  "downloads/WristBili-3.1.7.rpk",
+                                    "versionCode":  318
+                                }
+                  },
+    "ext":  {
+
+            }
 }
